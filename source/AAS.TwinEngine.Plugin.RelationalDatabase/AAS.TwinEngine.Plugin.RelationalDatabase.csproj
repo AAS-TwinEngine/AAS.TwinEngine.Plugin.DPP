@@ -9,7 +9,7 @@
 		<UserSecretsId>fb14f0e7-07e3-4277-a772-6e4662567e67</UserSecretsId>
 		<RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
 	</PropertyGroup>
- 
+    
 	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
 		<TreatWarningsAsErrors>False</TreatWarningsAsErrors>
 	</PropertyGroup>
@@ -35,6 +35,9 @@
 		<PackageReference Include="Serilog.AspNetCore" Version="[11.0.1]" />
 		<PackageReference Include="Serilog.Sinks.Console" Version="[6.1.2]" />
 		<PackageReference Include="Swashbuckle.AspNetCore" Version="[11.0.1]" />
+
+    <!-- Dependency track - Vulnerabilities -->
+    <PackageReference Include="YamlDotNet" Version="[18.1.2]" />
 	</ItemGroup>
 
 	<ItemGroup>
@@ -43,5 +46,5 @@
   </Content>
 </ItemGroup>
 
-  
+
 </Project>
