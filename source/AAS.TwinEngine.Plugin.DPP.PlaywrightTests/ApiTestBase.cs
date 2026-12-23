@@ -46,6 +46,7 @@ public abstract class ApiTestBase : IAsyncLifetime
             }
         });
 
+
         // Initialize base64 encoded identifiers
         AasIdentifier1 = Base64EncodeUrl("https://mm-software.com/ids/aas/000-001");
         AasIdentifier2 = Base64EncodeUrl("https://mm-software.com/ids/aas/000-002");
