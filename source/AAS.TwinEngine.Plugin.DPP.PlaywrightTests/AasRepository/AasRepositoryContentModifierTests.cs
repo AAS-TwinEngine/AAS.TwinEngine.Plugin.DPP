@@ -133,7 +133,7 @@ public class AasRepositoryContentModifierTests : ApiTestBase
         await AssertStatusAsync($"{NameplateRoute}/submodel-elements/DoesNotExist/{modifier}", 404);
     }
 
-    [Theory(Skip = "Known defect (PR #282 review F2/F4): invalid or out-of-range list index paths return 500 instead of 404.")]
+    [Theory]
     [InlineData("DoesNotExist%255B0%255D")]
     [InlineData("Documents%255B99%255D")]
     [InlineData("Documents%255B99999999999%255D")]
