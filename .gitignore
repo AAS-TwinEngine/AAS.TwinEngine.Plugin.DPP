@@ -43,3 +43,4 @@ TestResults/
 $RECYCLE.BIN/
 appsettings.*.json
 .sonarqube/
+*.lscache
