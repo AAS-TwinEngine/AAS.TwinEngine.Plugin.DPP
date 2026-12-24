@@ -193,6 +193,9 @@
     <None Update="SubmodelRepository\TestData\GetAllSubmodels_WithTwoFieldCursor_Expected.json">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
+    <None Update="Description\TestData\GetDescription_Expected.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
     <None Update="Discovery\TestData\GetSpecificAssetIdByAasIdentifier_Expected.json">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
