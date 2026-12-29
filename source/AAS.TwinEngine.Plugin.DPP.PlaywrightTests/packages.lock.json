@@ -31,9 +31,9 @@
       },
       "Microsoft.Playwright": {
         "type": "Direct",
-        "requested": "[1.66.0, 1.66.0]",
-        "resolved": "1.66.0",
-        "contentHash": "XDuj4zJk3x5wzchcZdH1EYPUNUFALgQSnJTeyCU9Sp0JIqd+dtDh3/CI3zciRHeP+o209i1/M7SMqEjY1FvTnQ==",
+        "requested": "[1.66.1, 1.66.1]",
+        "resolved": "1.66.1",
+        "contentHash": "LwJ85+1PzaFjGY56HLsly9NT3uejLivOyIc2BzasLy5zFoFhfTVfflytr1P6DzYLpM0gwyUROaTbqFXH6igbnQ==",
         "dependencies": {
           "Microsoft.Bcl.AsyncInterfaces": "6.0.0",
           "System.ComponentModel.Annotations": "5.0.0"
@@ -41,13 +41,13 @@
       },
       "Microsoft.Playwright.NUnit": {
         "type": "Direct",
-        "requested": "[1.66.0, 1.66.0]",
-        "resolved": "1.66.0",
-        "contentHash": "oHlN+/W7UpDLVqMYJEF9a5L/5i3249/kqy2hJcM2r5GevB3bntVFSTSrGlJC+MyuDPFHcjHpIzMg32amB7et/Q==",
+        "requested": "[1.66.1, 1.66.1]",
+        "resolved": "1.66.1",
+        "contentHash": "qOeNhpr6AC4h52FJw80SopbMSZjBBZgRK2tXN6lL59lmWd3vbTAvZKmWETGsEuyalYPE3FnNNEw1gURNWpj9JQ==",
         "dependencies": {
           "Microsoft.NET.Test.Sdk": "17.8.0",
-          "Microsoft.Playwright": "1.66.0",
-          "Microsoft.Playwright.TestAdapter": "1.66.0",
+          "Microsoft.Playwright": "1.66.1",
+          "Microsoft.Playwright.TestAdapter": "1.66.1",
           "NUnit": "3.13.2",
           "NUnit3TestAdapter": "4.0.0"
         }
@@ -375,10 +375,10 @@
       },
       "Microsoft.Playwright.TestAdapter": {
         "type": "Transitive",
-        "resolved": "1.66.0",
-        "contentHash": "XZDsoZdfdwits9USl8M0mQHJizEd4dG2N44waRzSd9Yrhpyg/JSvfv2mow41PyI3FxWTFLUalu1TvHq7Chn3Xw==",
+        "resolved": "1.66.1",
+        "contentHash": "H4gBOyg8F0fFBI6KpMXzSLK3NTZfQARE6Xe5mVeOhYE/RfnKJEtoXp33fe7uoxz1NDK40V5uTSMZXCmB4VB8Pw==",
         "dependencies": {
-          "Microsoft.Playwright": "1.66.0",
+          "Microsoft.Playwright": "1.66.1",
           "Microsoft.TestPlatform.ObjectModel": "17.3.0"
         }
       },
